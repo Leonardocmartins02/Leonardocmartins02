@@ -1,74 +1,70 @@
-<h1 align="center">Leonardo Martins</h1>
-
 <p align="center">
-  <a href="https://portfolio-fullstack-delta-seven.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Desenvolvedor+Full+Stack;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+PostgreSQL;Do+suporte+de+TI+ao+c%C3%B3digo+em+produ%C3%A7%C3%A3o" alt="Desenvolvedor Full Stack" />
-  </a>
+  <img src="assets/terminal.svg" width="100%" alt="Terminal animado. whoami: Leonardo Martins, desenvolvedor full stack em Ribeirão Preto/SP. Stack: React, Next.js, TypeScript, Node, PostgreSQL e Supabase. Carreira: suporte de TI, infraestrutura, código em produção. Projetos: SimpleStock, Perol e chadbb." />
 </p>
 
 <p align="center">
-  <a href="https://portfolio-fullstack-delta-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://portfolio-fullstack-delta-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
   <a href="https://www.linkedin.com/in/leonardo-martins-167a46227"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:leonardocmartins02@hotmail.com"><img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail" /></a>
+  <a href="mailto:leonardocmartins02@hotmail.com"><img src="https://img.shields.io/badge/E--mail-3fb950?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail" /></a>
 </p>
 
----
+Venho do **suporte de TI e da infraestrutura** — redes, servidores, backup, o chamado das 8h da manhã. Hoje escrevo o software que eu gostaria de ter suportado: transações que não deixam o estoque ficar negativo, formulários que não perdem a mensagem quando o e-mail cai, testes contra banco de verdade.
 
-### Sobre mim
+```ts
+const leo = {
+  local: "Ribeirão Preto, SP",
+  formacao: "Análise e Desenvolvimento de Sistemas — UNIP",
+  hoje: "Analista de Suporte de TI @ Elo Infraestrutura",
+  construo: ["React", "Next.js", "TypeScript", "Node", "PostgreSQL"],
+  obsessao: "o que acontece depois do deploy",
+  procurando: "vaga remota como dev full stack",
+} as const;
+```
 
-Desenvolvedor full stack em Ribeirão Preto/SP, formado em **Análise e Desenvolvimento de Sistemas (UNIP)**.
-Trabalho com **suporte de TI e infraestrutura** (N1/N2, redes, Windows/Linux, backups) e levo isso para o código: me preocupo com o que acontece depois do deploy — concorrência, falhas, testes e quem vai manter.
+## Projetos
 
-- 🔭 Analista de Suporte de TI na **Elo Infraestrutura**
-- 🛠️ Construo aplicações com **React, Next.js, TypeScript, Node e PostgreSQL/Supabase**
-- 🎯 Aberto a oportunidades **remotas** como desenvolvedor full stack
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/simplestock"><img src="assets/simplestock.jpg" alt="Painel de produtos do SimpleStock com saldos e alertas de estoque baixo" /></a>
+      <h3><a href="https://github.com/Leonardocmartins02/Sistema-Estoque-main">📦 SimpleStock</a></h3>
+      Controle de estoque com histórico auditável. Duas saídas ao mesmo tempo nunca aprovam a mesma unidade: transação + <code>SELECT … FOR UPDATE</code>, testado contra PostgreSQL real e com CI.
+      <br/><sub>React · Express · Prisma · PostgreSQL · Vitest</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/perol"><img src="assets/perol.jpg" alt="Landing page da Perol no desktop e no celular, com galeria do produto e seleção de kits" /></a>
+      <h3><a href="https://github.com/Leonardocmartins02/pixel-perfect-replica">🛒 Perol</a></h3>
+      Landing page de vendas do F5 Flotador e do Lavix: kits, preço por unidade, antes e depois, checkout Yampi com UTMs. Código e artes meus.
+      <br/><sub>React 19 · TanStack Start · Tailwind v4 · Vitest</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://chadbb.online/"><img src="assets/chadbb.jpg" alt="Página inicial do chadbb, organizador de chá de bebê pelo celular" /></a>
+      <h3><a href="https://chadbb.online/">🍼 chadbb</a> <sub>no ar</sub></h3>
+      Organizador de chá de bebê: convite por link no WhatsApp, confirmação de presença e lista de presentes pelo celular.
+      <br/><sub>React · Supabase · Cloudflare Pages</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://portfolio-fullstack-delta-seven.vercel.app/"><img src="assets/portfolio.jpg" alt="Home do portfólio de Leonardo Martins com um notebook mostrando o dashboard do SimpleStock" /></a>
+      <h3><a href="https://github.com/Leonardocmartins02/portfolio-fullstack">🌐 Portfólio</a></h3>
+      Portfólio com back-end de verdade: painel admin com login, contato que salva no banco mesmo se o e-mail falhar, deploy contínuo.
+      <br/><sub>Next.js 14 · Prisma · Neon · NextAuth · Resend</sub>
+    </td>
+  </tr>
+</table>
 
----
+<details>
+  <summary><b>🏫 Mais um: Agendamento de Salas</b></summary>
+  <br/>
+  <a href="https://github.com/Leonardocmartins02/Projeto-Agendamento-de-Salas">Reserva de salas universitárias</a> em Flask com API REST e checagem de conflito de horário. Corrigi uma race condition de reserva dupla e deixei um teste com duas requisições simultâneas para garantir que só uma passa.
+  <br/><sub>Python · Flask · SQLAlchemy · pytest</sub>
+</details>
 
-### Projetos
-
-#### 📦 [SimpleStock](https://github.com/Leonardocmartins02/Sistema-Estoque-main) — controle de estoque · [apresentação e vídeo](https://portfolio-fullstack-delta-seven.vercel.app/projetos/simplestock)
-Monorepo full stack para produtos, saldos, entradas, saídas e ajustes de inventário. Cada movimentação guarda saldo anterior, saldo resultante e responsável.
-Saldo protegido contra saídas simultâneas com transação + `SELECT … FOR UPDATE`, testado contra PostgreSQL real, com CI no GitHub Actions.
-`React` `Vite` `React Query` `Express` `Zod` `Prisma` `PostgreSQL` `Vitest`
-
-#### 🛒 [Perol — landing page de vendas](https://github.com/Leonardocmartins02/pixel-perfect-replica) · [apresentação](https://portfolio-fullstack-delta-seven.vercel.app/projetos/perol)
-Página de venda do F5 Flotador e do Lavix, com seleção de volume e kits, preço por unidade, comparadores de antes e depois, FAQ e checkout integrado à Yampi repassando UTMs. Código e artes feitos por mim.
-`React 19` `TanStack Start` `Tailwind CSS v4` `Vitest`
-
-#### 🍼 [chadbb](https://chadbb.online/) — organizador de chá de bebê, em produção · [apresentação](https://portfolio-fullstack-delta-seven.vercel.app/projetos/chadbb)
-Convites por link, confirmação de presença e lista de presentes pelo celular.
-`React` `Supabase` `Cloudflare Pages`
-
-#### 🌐 [Portfólio full stack](https://github.com/Leonardocmartins02/portfolio-fullstack) · [ver online](https://portfolio-fullstack-delta-seven.vercel.app/)
-Portfólio com back-end real: painel admin com login para gerenciar projetos, formulário de contato que salva no banco mesmo se o e-mail falhar, deploy contínuo na Vercel.
-`Next.js 14` `Prisma` `PostgreSQL (Neon)` `NextAuth` `Resend`
-
-#### 🏫 [Agendamento de Salas](https://github.com/Leonardocmartins02/Projeto-Agendamento-de-Salas)
-Reserva de salas universitárias com API REST e validação de conflito de horários no backend, incluindo correção de race condition de reserva dupla, coberta por testes.
-`Python` `Flask` `SQLAlchemy` `SQLite` `pytest`
-
----
-
-### Stack
+## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,postgres,prisma,supabase,python,githubactions,linux&perline=12" alt="TypeScript, React, Next.js, Tailwind, Node.js, Express, PostgreSQL, Prisma, Supabase, Python, GitHub Actions e Linux" />
 </p>
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-</p>
+
+<p align="center"><sub>Aberto a vagas remotas · <a href="mailto:leonardocmartins02@hotmail.com">leonardocmartins02@hotmail.com</a></sub></p>

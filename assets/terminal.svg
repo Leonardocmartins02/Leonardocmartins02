@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="t d">
+  <title id="t">Leonardo Martins, desenvolvedor full stack</title>
+  <desc id="d">Terminal animado: whoami mostra Leonardo Martins, desenvolvedor full stack em Ribeirão Preto; a stack é React, Next.js, TypeScript, Node e PostgreSQL; a trajetória vai do suporte de TI e infraestrutura ao código em produção; e três projetos no ar: SimpleStock, Perol e chadbb.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 17px; }
+    .p { fill: #3fb950; } .path { fill: #58a6ff; } .cmd { fill: #e6edf3; }
+    .out { fill: #c9d1d9; } .mut { fill: #8b949e; } .acc { fill: #d2a8ff; } .ok { fill: #3fb950; } .warn { fill: #e3b341; }
+    .l { opacity: 0; animation: show .01s linear forwards; }
+    .type { clip-path: inset(0 100% 0 0); animation: type .7s steps(22, end) forwards; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .l, .type { animation: none; opacity: 1; clip-path: none; }
+      .cursor { animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="428" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M1 15a14 14 0 0 1 14-14h870a14 14 0 0 1 14 14v25H1z" fill="#161b22"/>
+  <line x1="1" y1="40" x2="899" y2="40" stroke="#30363d" stroke-width="2"/>
+  <circle cx="26" cy="21" r="6.5" fill="#ff5f57"/><circle cx="48" cy="21" r="6.5" fill="#febc2e"/><circle cx="70" cy="21" r="6.5" fill="#28c840"/>
+  <text x="450" y="26" text-anchor="middle" class="mono mut" style="font-size:13px">leo@ribeirao-preto: ~</text>
+
+  <g class="mono">
+    <!-- 1 -->
+    <g class="l" style="animation-delay:.3s"><text x="28" y="76"><tspan class="p">leo</tspan><tspan class="mut">:</tspan><tspan class="path">~</tspan><tspan class="mut">$ </tspan></text></g>
+    <g class="l" style="animation-delay:.3s"><text x="100" y="76" class="cmd type" style="animation-delay:.4s">whoami</text></g>
+    <g class="l" style="animation-delay:1.2s"><text x="28" y="102"><tspan class="cmd" font-weight="700">Leonardo Martins</tspan><tspan class="mut"> — </tspan><tspan class="acc">Desenvolvedor Full Stack</tspan><tspan class="mut"> · Ribeirão Preto/SP</tspan></text></g>
+
+    <!-- 2 -->
+    <g class="l" style="animation-delay:1.7s"><text x="28" y="140"><tspan class="p">leo</tspan><tspan class="mut">:</tspan><tspan class="path">~</tspan><tspan class="mut">$ </tspan></text></g>
+    <g class="l" style="animation-delay:1.7s"><text x="100" y="140" class="cmd type" style="animation-delay:1.8s">cat stack.txt</text></g>
+    <g class="l" style="animation-delay:2.6s"><text x="28" y="166" class="out">React · Next.js · TypeScript · Node · PostgreSQL · Supabase</text></g>
+
+    <!-- 3 -->
+    <g class="l" style="animation-delay:3.1s"><text x="28" y="204"><tspan class="p">leo</tspan><tspan class="mut">:</tspan><tspan class="path">~</tspan><tspan class="mut">$ </tspan></text></g>
+    <g class="l" style="animation-delay:3.1s"><text x="100" y="204" class="cmd type" style="animation-delay:3.2s">git log --carreira</text></g>
+    <g class="l" style="animation-delay:4.0s"><text x="28" y="230"><tspan class="warn">suporte de TI</tspan><tspan class="mut">  →  </tspan><tspan class="warn">infraestrutura</tspan><tspan class="mut">  →  </tspan><tspan class="ok">código em produção</tspan></text></g>
+
+    <!-- 4 -->
+    <g class="l" style="animation-delay:4.5s"><text x="28" y="268"><tspan class="p">leo</tspan><tspan class="mut">:</tspan><tspan class="path">~</tspan><tspan class="mut">$ </tspan></text></g>
+    <g class="l" style="animation-delay:4.5s"><text x="100" y="268" class="cmd type" style="animation-delay:4.6s">./deploy --projetos</text></g>
+    <g class="l" style="animation-delay:5.4s"><text x="28" y="294"><tspan class="ok">✔ simplestock</tspan><tspan class="out" x="190">estoque à prova de saídas simultâneas</tspan></text></g>
+    <g class="l" style="animation-delay:5.8s"><text x="28" y="320"><tspan class="ok">✔ perol</tspan><tspan class="out" x="190">landing page com checkout integrado</tspan></text></g>
+    <g class="l" style="animation-delay:6.2s"><text x="28" y="346"><tspan class="ok">✔ chadbb</tspan><tspan class="out" x="190">no ar em chadbb.online</tspan></text></g>
+    <g class="l" style="animation-delay:6.6s"><text x="28" y="372" class="mut">deploy concluído · aberto a vagas remotas</text></g>
+
+    <!-- prompt final -->
+    <g class="l" style="animation-delay:7.0s"><text x="28" y="408"><tspan class="p">leo</tspan><tspan class="mut">:</tspan><tspan class="path">~</tspan><tspan class="mut">$ </tspan></text>
+      <rect class="cursor" x="100" y="393" width="10" height="20" fill="#e6edf3"/></g>
+  </g>
+</svg>
