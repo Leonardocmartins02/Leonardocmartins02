@@ -33,6 +33,9 @@ Venho do **suporte de TI e da infraestrutura** — redes, servidores, backup, o 
   <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/simplestock"><b>▶ Ver demonstração</b></a> · <a href="https://github.com/Leonardocmartins02/Sistema-Estoque-main">Código</a>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="42%" valign="top">
   <sub>FULL STACK · 🟢 EM PRODUÇÃO</sub>
@@ -49,6 +52,9 @@ Venho do **suporte de TI e da infraestrutura** — redes, servidores, backup, o 
   <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/chadbb"><img src="assets/chadbb-demo.webp" width="460" alt="Demonstração do chadbb: painel do organizador com presença, convidados e presentes, e a confirmação e reserva de presentes pelo convidado no celular" /></a>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="58%" valign="middle">
   <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/perol"><img src="assets/perol-demo.webp" width="460" alt="Demonstração da landing page Perol: galeria e kits, dúvidas, guia por ambiente, troca para o Lavix e versão para celular" /></a>
