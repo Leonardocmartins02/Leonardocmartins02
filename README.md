@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-fullstack-delta-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://portfolio-fullstack-delta-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-8957e5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
   <a href="https://www.linkedin.com/in/leonardo-martins-167a46227"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:leonardocmartins02@hotmail.com"><img src="https://img.shields.io/badge/E--mail-3fb950?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail" /></a>
 </p>
