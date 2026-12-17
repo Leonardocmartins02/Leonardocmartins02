@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="566" viewBox="0 0 900 566" role="img" aria-labelledby="t d">
+<title id="t">leo.ts</title>
+<desc id="d">Objeto TypeScript que descreve Leonardo Martins: Ribeirão Preto, SP; formado em Análise e Desenvolvimento de Sistemas pela UNIP; Analista de Suporte de TI na Elo Infraestrutura; stack de front (React, Next.js, TypeScript, Tailwind), back (Node, Express, Supabase, Flask), dados (PostgreSQL, Prisma, RLS, transações), testes (Vitest, Playwright, pytest) e infra (Linux, Windows, redes, backups); diferencial: debugar do cabo de rede ao SELECT FOR UPDATE; procurando vaga remota como dev full stack. Contato: leonardocmartins02@hotmail.com.</desc>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:15px;white-space:pre}
+.ln{fill:#6e7681} .cur{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+.hl{animation:h 6s ease-in-out infinite} @keyframes h{0%,100%{opacity:.0}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.cur,.hl{animation:none}}
+</style>
+<rect x="1" y="1" width="898" height="564" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M1 15a14 14 0 0 1 14-14h870a14 14 0 0 1 14 14v25H1z" fill="#010409"/>
+<rect x="96" y="2" width="120" height="38" fill="#0d1117"/><rect x="96" y="2" width="120" height="2" fill="#f78166"/>
+<circle cx="26" cy="21" r="6.5" fill="#ff5f57"/><circle cx="48" cy="21" r="6.5" fill="#febc2e"/><circle cx="70" cy="21" r="6.5" fill="#28c840"/>
+<text x="116" y="26" class="m" style="font-size:13px"><tspan fill="#3178c6" font-weight="700">TS</tspan><tspan fill="#e6edf3"> leo.ts</tspan></text>
+<line x1="1" y1="40" x2="899" y2="40" stroke="#30363d" stroke-width="2"/>
+<rect class="hl" x="2" y="410" width="896" height="22" fill="#388bfd" fill-opacity=".12"/>
+<g class="m" xml:space="preserve">
+<text x="44" y="74" text-anchor="end" class="ln">1</text>
+<text x="62" y="74"><tspan fill="#8b949e">// leo.ts — tipado, testado e em produção</tspan></text>
+<text x="44" y="96" text-anchor="end" class="ln">2</text>
+<text x="44" y="118" text-anchor="end" class="ln">3</text>
+<text x="62" y="118"><tspan fill="#ff7b72">type </tspan><tspan fill="#ffa657">Camada</tspan><tspan fill="#c9d1d9"> = </tspan><tspan fill="#a5d6ff">"front"</tspan><tspan fill="#c9d1d9"> | </tspan><tspan fill="#a5d6ff">"back"</tspan><tspan fill="#c9d1d9"> | </tspan><tspan fill="#a5d6ff">"dados"</tspan><tspan fill="#c9d1d9"> | </tspan><tspan fill="#a5d6ff">"testes"</tspan><tspan fill="#c9d1d9"> | </tspan><tspan fill="#a5d6ff">"infra"</tspan><tspan fill="#c9d1d9">;</tspan></text>
+<text x="44" y="140" text-anchor="end" class="ln">4</text>
+<text x="44" y="162" text-anchor="end" class="ln">5</text>
+<text x="62" y="162"><tspan fill="#ff7b72">export const </tspan><tspan fill="#ffa657">leo</tspan><tspan fill="#c9d1d9"> = {</tspan></text>
+<text x="44" y="184" text-anchor="end" class="ln">6</text>
+<text x="62" y="184"><tspan fill="#79c0ff">  nome</tspan><tspan fill="#c9d1d9">: </tspan><tspan fill="#a5d6ff">"Leonardo Martins"</tspan><tspan fill="#c9d1d9">,</tspan></text>
+<text x="44" y="206" text-anchor="end" class="ln">7</text>
+<text x="62" y="206"><tspan fill="#79c0ff">  base</tspan><tspan fill="#c9d1d9">: </tspan><tspan fill="#a5d6ff">"Ribeirão Preto, SP"</tspan><tspan fill="#c9d1d9">,</tspan></text>
+<text x="44" y="228" text-anchor="end" class="ln">8</text>
+<text x="62" y="228"><tspan fill="#79c0ff">  formacao</tspan><tspan fill="#c9d1d9">: </tspan><tspan fill="#a5d6ff">"Análise e Desenvolvimento de Sistemas · UNIP"</tspan><tspan fill="#c9d1d9">,</tspan></text>
+<text x="44" y="250" text-anchor="end" class="ln">9</text>
+<text x="62" y="250"><tspan fill="#79c0ff">  agora</tspan><tspan fill="#c9d1d9">: </tspan><tspan fill="#a5d6ff">"Analista de Suporte de TI @ Elo Infraestrutura"</tspan><tspan fill="#c9d1d9">,</tspan></text>
+<text x="44" y="272" text-anchor="end" class="ln">10</text>
+<text x="62" y="272"><tspan fill="#79c0ff">  stack</tspan><tspan fill="#c9d1d9">: {</tspan></text>
+<text x="44" y="294" text-anchor="end" class="ln">11</text>
+<text x="62" y="294"><tspan fill="#79c0ff">    front</tspan><tspan fill="#c9d1d9">:  [</tspan><tspan fill="#a5d6ff">"React"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Next.js"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"TypeScript"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Tailwind"</tspan><tspan fill="#c9d1d9">],</tspan></text>
+<text x="44" y="316" text-anchor="end" class="ln">12</text>
+<text x="62" y="316"><tspan fill="#79c0ff">    back</tspan><tspan fill="#c9d1d9">:   [</tspan><tspan fill="#a5d6ff">"Node"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Express"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Supabase"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Flask"</tspan><tspan fill="#c9d1d9">],</tspan></text>
+<text x="44" y="338" text-anchor="end" class="ln">13</text>
+<text x="62" y="338"><tspan fill="#79c0ff">    dados</tspan><tspan fill="#c9d1d9">:  [</tspan><tspan fill="#a5d6ff">"PostgreSQL"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Prisma"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"RLS"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"transações"</tspan><tspan fill="#c9d1d9">],</tspan></text>
+<text x="44" y="360" text-anchor="end" class="ln">14</text>
+<text x="62" y="360"><tspan fill="#79c0ff">    testes</tspan><tspan fill="#c9d1d9">: [</tspan><tspan fill="#a5d6ff">"Vitest"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Playwright"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"pytest"</tspan><tspan fill="#c9d1d9">],</tspan></text>
+<text x="44" y="382" text-anchor="end" class="ln">15</text>
+<text x="62" y="382"><tspan fill="#79c0ff">    infra</tspan><tspan fill="#c9d1d9">:  [</tspan><tspan fill="#a5d6ff">"Linux"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Windows"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"redes"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"backups"</tspan><tspan fill="#c9d1d9">],</tspan></text>
+<text x="44" y="404" text-anchor="end" class="ln">16</text>
+<text x="62" y="404"><tspan fill="#c9d1d9">  } </tspan><tspan fill="#ff7b72">satisfies </tspan><tspan fill="#ffa657">Record</tspan><tspan fill="#c9d1d9">&lt;</tspan><tspan fill="#ffa657">Camada</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#ffa657">string</tspan><tspan fill="#c9d1d9">[]&gt;,</tspan></text>
+<text x="44" y="426" text-anchor="end" class="ln">17</text>
+<text x="62" y="426"><tspan fill="#79c0ff">  diferencial</tspan><tspan fill="#c9d1d9">: </tspan><tspan fill="#a5d6ff">"debugo do cabo de rede ao SELECT … FOR UPDATE"</tspan><tspan fill="#c9d1d9">,</tspan></text>
+<text x="44" y="448" text-anchor="end" class="ln">18</text>
+<text x="62" y="448"><tspan fill="#79c0ff">  procurando</tspan><tspan fill="#c9d1d9">: </tspan><tspan fill="#a5d6ff">"vaga remota · dev full stack"</tspan><tspan fill="#c9d1d9">,</tspan></text>
+<text x="44" y="470" text-anchor="end" class="ln">19</text>
+<text x="62" y="470"><tspan fill="#c9d1d9">} </tspan><tspan fill="#ff7b72">as const</tspan><tspan fill="#c9d1d9">;</tspan></text>
+<text x="44" y="492" text-anchor="end" class="ln">20</text>
+<text x="44" y="514" text-anchor="end" class="ln">21</text>
+<text x="62" y="514"><tspan fill="#8b949e">// bora conversar? → leonardocmartins02@hotmail.com</tspan></text>
+<rect class="cur" x="62" y="476" width="2" height="18" fill="#e6edf3"/>
+</g>
+<path d="M1 538h898v13a14 14 0 0 1-14 14H15a14 14 0 0 1-14-14z" fill="#1f6feb"/>
+<text x="16" y="556" class="m" style="font-size:12px" fill="#ffffff">⎇ main   ✓ 0 problemas</text>
+<text x="884" y="556" text-anchor="end" class="m" style="font-size:12px" fill="#ffffff">TypeScript · UTF-8 · Ribeirão Preto, SP</text>
+</svg>
