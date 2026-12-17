@@ -19,7 +19,7 @@ Venho do **suporte de TI e da infraestrutura** — redes, servidores, backup, o 
 <table>
 <tr>
 <td width="58%" valign="middle">
-  <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/simplestock"><img src="assets/simplestock-demo.webp" width="100%" alt="Demonstração do SimpleStock: dashboard, lista de produtos e registro de uma movimentação de estoque" /></a>
+  <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/simplestock"><img src="assets/simplestock-demo.webp" width="460" alt="Demonstração do SimpleStock: dashboard, lista de produtos e registro de uma movimentação de estoque" /></a>
 </td>
 <td width="42%" valign="top">
   <sub>FULL STACK · PROJETO PRINCIPAL</sub>
@@ -46,12 +46,12 @@ Venho do **suporte de TI e da infraestrutura** — redes, servidores, backup, o 
   <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/chadbb"><b>▶ Ver demonstração</b></a> · <a href="https://chadbb.online/">chadbb.online</a>
 </td>
 <td width="58%" valign="middle">
-  <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/chadbb"><img src="assets/chadbb-demo.webp" width="100%" alt="Demonstração do chadbb: painel do organizador com presença, convidados e presentes, e a confirmação e reserva de presentes pelo convidado no celular" /></a>
+  <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/chadbb"><img src="assets/chadbb-demo.webp" width="460" alt="Demonstração do chadbb: painel do organizador com presença, convidados e presentes, e a confirmação e reserva de presentes pelo convidado no celular" /></a>
 </td>
 </tr>
 <tr>
 <td width="58%" valign="middle">
-  <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/perol"><img src="assets/perol-demo.webp" width="100%" alt="Demonstração da landing page Perol: galeria e kits, dúvidas, guia por ambiente, troca para o Lavix e versão para celular" /></a>
+  <a href="https://portfolio-fullstack-delta-seven.vercel.app/projetos/perol"><img src="assets/perol-demo.webp" width="460" alt="Demonstração da landing page Perol: galeria e kits, dúvidas, guia por ambiente, troca para o Lavix e versão para celular" /></a>
 </td>
 <td width="42%" valign="top">
   <sub>LANDING PAGE · FRONT-END</sub>
